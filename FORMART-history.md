@@ -4,6 +4,17 @@
 The top row for each model is the latest version. Use the latest version unless we advise otherwise.
 各機種の一番上が最新版です。通常は最新版をご使用ください。
 
+### FORMART 3
+
+| 版本 Version | 日期 Date | 更新內容 Changes | 下載 |
+|---|---|---|---|
+| 1.0.25（100V） | 2026-11 | 改善預熱判斷；220–240V 機依電壓調整加熱功率 / Improves preheating detection; heating power follows the voltage setting on 220–240V units | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/download/formart-3-1.0.25/FORMART-3_100V_v1.0.25.zip) |
+| 1.0.25（110V） | 2026-11 | 同上 / Same as above | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/download/formart-3-1.0.25/FORMART-3_110V_v1.0.25.zip) |
+| 1.0.25（120V） | 2026-11 | 同上 / Same as above | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/download/formart-3-1.0.25/FORMART-3_120V_v1.0.25.zip) |
+| 1.0.25（220V） | 2026-11 | 同上 / Same as above | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/download/formart-3-1.0.25/FORMART-3_220V_v1.0.25.zip) |
+| 1.0.25（230V） | 2026-11 | 同上 / Same as above | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/download/formart-3-1.0.25/FORMART-3_230V_v1.0.25.zip) |
+| 1.0.25（240V） | 2026-11 | 同上 / Same as above | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/download/formart-3-1.0.25/FORMART-3_240V_v1.0.25.zip) |
+
 ### FORMART 專業版 / FORMART 2 — 100–120V
 
 | 版本 Version | 日期 Date | 更新內容 Changes | 下載 |
@@ -40,6 +51,7 @@ The top row for each model is the latest version. Use the latest version unless 
 |---|---|---|---|
 | 1.7（110V） | 2026-11 | 改善預熱與溫度讀取 / Improves preheating and temperature reading | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/download/formart-s-1.7/FORMART-S_110V_v1.7.zip) |
 | 1.7（120V） | 2026-11 | 同上 / Same as above | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/download/formart-s-1.7/FORMART-S_120V_v1.7.zip) |
+| 1.8（220–240V） | 2026-11 | 改善預熱與溫度讀取、電流檢測 / Improves preheating, temperature reading and current detection | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/download/formart-s-220-240v-1.8/FORMART-S_220-240V_v1.8.zip) |
 | 1.5（110V） | 2026-07 | 版本號顯示供電電壓 / Version number shows the supply voltage | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/download/formart-s-1.5/FORMART-S_110V_v1.5.zip) |
 | 1.5（120V） | 2026-07 | 同上 / Same as above | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/download/formart-s-1.5/FORMART-S_120V_v1.5.zip) |
 | 1.3（100–120V） | 2024-12 | 修正供電電壓過高導致的加熱錯誤 / Fixes heating errors caused by high supply voltage | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/download/formart-s-1.3/FORMART-S_100-120V_v1.3.zip) |

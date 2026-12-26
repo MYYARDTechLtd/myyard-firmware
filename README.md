@@ -4,10 +4,23 @@
 Click Download to get the zip directly. No GitHub account needed. Instructions are inside the zip.
 Download をクリックすると zip が直接ダウンロードされます。アカウントは不要です。手順は zip に同梱されています。
 
+## 更新教學｜How to update｜更新手順
+
+每個 zip 裡都有圖文教學，請打開「教學_TUTORIAL.html」。 / Every zip includes an illustrated guide: open 教學_TUTORIAL.html. / 各 zip に図解手順（教學_TUTORIAL.html）が入っています。
+
+- 線上圖文教學 / Online guide / オンライン版：**[FORMART](FORMART-guide.md)** ・ **[FORMOVA](FORMOVA-guide.md)**
+- 影片 / Video / 動画（FORMART）：[中文](https://youtu.be/c-6o2cEEHWY) ・ [English](https://youtu.be/wJKqCd_E2HM)
+
 ## FORMART — 最新版 Latest
 
 | 機型 Model | 電壓 Voltage | 版本 Version | 下載 |
 |---|---|---|---|
+| FORMART 3 | 100V | 1.0.25 | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/latest/download/FORMART-3_100V.zip) |
+| FORMART 3 | 110V | 1.0.25 | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/latest/download/FORMART-3_110V.zip) |
+| FORMART 3 | 120V | 1.0.25 | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/latest/download/FORMART-3_120V.zip) |
+| FORMART 3 | 220V | 1.0.25 | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/latest/download/FORMART-3_220V.zip) |
+| FORMART 3 | 230V | 1.0.25 | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/latest/download/FORMART-3_230V.zip) |
+| FORMART 3 | 240V | 1.0.25 | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/latest/download/FORMART-3_240V.zip) |
 | FORMART 專業版 / FORMART 2 | 100–120V | 4.4 | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/latest/download/FORMART-2_100-120V.zip) |
 | FORMART 專業版 / FORMART 2（20A） | 220–240V | 4.7 | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/latest/download/FORMART-2_220-240V_20A.zip) |
 | FORMART 專業版 / FORMART 2（5A）※ | 220–240V | 4.3 | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/latest/download/FORMART-2_220-240V_5A.zip) |
@@ -15,6 +28,7 @@ Download をクリックすると zip が直接ダウンロードされます。
 | FORMART SE（5A） | 220–240V | 3.3 | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/latest/download/FORMART-SE_220-240V.zip) |
 | FORMART S | 110V | 1.7 | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/latest/download/FORMART-S_110V.zip) |
 | FORMART S | 120V | 1.7 | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/latest/download/FORMART-S_120V.zip) |
+| FORMART S | 220–240V | 1.8 | [Download](https://github.com/MYYARDTechLtd/myyard-firmware/releases/latest/download/FORMART-S_220-240V.zip) |
 
 ※ 開機畫面的韌體版本有「230V5AV」字樣的機台請選 5A 版。 / Choose the 5A version if the version shown at power-on contains "230V5AV". / 起動時の表示に「230V5AV」が含まれる場合は 5A 版を選んでください。
 
