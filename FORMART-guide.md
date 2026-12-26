@@ -92,6 +92,6 @@ Turn the machine off, unplug the USB cable, then turn it on again and check that
 
 ## 常見問題 / Troubleshooting / トラブルシューティング
 
-- 一直停在 Uploading 或出現錯誤：確認 Device 與 COM port，拔插 USB 線後再試。<br>Stuck on Uploading or an error: check Device and COM port, replug the USB cable and try again.<br>Uploading のまま進まない、またはエラー：Device と COM port を確認し、USB を挿し直して再試行してください。
+- 一直停在 Uploading 或出現錯誤：確認 Device 與 COM port，拔插電腦端的 USB 線後再試。<br>Stuck on Uploading or an error: check Device and COM port, replug the USB cable and try again.<br>Uploading のまま進まない、またはエラー：Device と COM port を確認し、USB を挿し直して再試行してください。
 - 中途失敗：保持機台開機，重新按 Upload。<br>Failed partway: keep the machine on and click Upload again.<br>途中で失敗：電源を入れたまま、もう一度 Upload をクリックしてください。
 - 還是抓不到機台：換一條 USB 線，有些線只能充電。<br>Still not detected: try another USB cable. Some cables only charge.<br>認識されない場合：別の USB ケーブルをお試しください。充電専用のものがあります。
